@@ -1,10 +1,10 @@
 # Lab Reflection: Unit 8 Lab 1 - Git Version Control + Debugging (BuggyProgram)
 
 ## Student Name
-Enter your name here.
+Dominic Coles
 
 ## GitHub Repository URL
-Paste your GitHub repository URL here.
+https://github.com/dlcoles05/cmsc115unit8_lab1
 
 ---
 
