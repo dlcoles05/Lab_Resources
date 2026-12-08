@@ -4,11 +4,9 @@ public class BuggyProgram {
     public static String getGrade(int score) {
         if (score >= 90) {
             return "Exceeds";
-        }
-        else if (score >= 80) {
-                return "Meets";
-        }
-        else {
+        } else if (score >= 80) {
+            return "Meets";
+        } else {
             return "Does Not Meet";
         }
     }
@@ -30,10 +28,16 @@ public class BuggyProgram {
     public static int sumRange(int start, int end) {
         int sum = 0;
 
-        for (int i = start; i <= end; i++) {
-            sum += i;
+        if (start <= end) {
+            for (int i = start; i <= end; i++) {
+                sum += i;
+            }
+        } else {
+            for (int i = start; i >= end; i--) {
+                sum += i;
+            }
         }
 
         return sum;
+        }
     }
-}

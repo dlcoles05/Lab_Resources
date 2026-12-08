@@ -53,16 +53,16 @@ https://github.com/dlcoles05/Lab_Resources
 # Commit 4: Task 3 (sumRange)
 
 ## Which tests in Task3Test were failing before your fix?
--
+- Only testSumRangeReverseOrder() was failing. The test expected 15, but the program returned 0.
 
 ## What was the issue in the code?
--
+- The for loop only worked when the starting number was smaller than or equal to the ending number. If the numbers were reversed, the loop wouldn't run at all.
 
 ## What change did you make to fix it?
--
+- I added a condition that checks which number is larger. If the starting number is smaller, the loop counts upward. Otherwise, it counts backwards, allowing the method to calculate the sum in either direction. 
 
 ## How did the tests help guide your fix?
--
+- The JUnit test shown that the method worked for normal ranges but failed when the numbers were reversed. That helped me narrow down the issue to the loop condition instead of changing parts of the code that were already working.
 
 ---
 
