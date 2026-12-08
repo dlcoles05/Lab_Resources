@@ -4,33 +4,34 @@
 Dominic Coles
 
 ## GitHub Repository URL
-https://github.com/dlcoles05/cmsc115unit8_lab1
+https://github.com/dlcoles05/Lab_Resources
 
 ---
 
-# Commit 1: Initial Commit
+# Commit 1: BuggyProgram starter with JUnit test
+=
 
 ## What did you include in this commit?
--
+- I included the original BuggyProgram.java file, the JUnit test files, and the README.md file before making any changes.
 
 ## What was the purpose of this commit?
--
+- The purpose was to save the original version of the project so I could track my progress and compare the changes I make while fixing the bugs.
 
 ---
 
 # Commit 2: Task 1 (getGrade)
 
 ## Which tests in Task1Test were failing before your fix?
--
+- Both the testGrades() and testEdges() were failing.
 
 ## What was the issue in the code?
--
+- The method had the grading conditions mixed up. Higher scores were returning "Meets" instead of "Exceeds," and the conditions didn't correctly handle scores of exactly 80 or 90.
 
 ## What change did you make to fix it?
--
+- I corrected teh conditions sos scores of 90 or higher return "Exceeds," scores from 80 to 89 return "Meets," and anything below 80 returns "Does Not Meet."
 
 ## How did the tests help guide your fix?
--
+- The JUnit test shown me what the program was supposed to return compared to what it actually returned. That made it easier to identify the incorrect conditions and verify the fix.
 
 ---
 
