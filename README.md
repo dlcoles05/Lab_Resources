@@ -69,26 +69,26 @@ https://github.com/dlcoles05/Lab_Resources
 # Overall Reflection
 
 ## Which task was the easiest to fix? Why?
--
+- I would say Task 2 was the easiest one once I understood what was causing the problem. The loop was going beyond the array's length, and the sum was starting at 1 instead of 0. Once I corrected those two things, the method worked properly.
 
 ## Which task was the most difficult? Why?
--
+- Task 3 was the most difficult because I had to figure out why the method wasn't working when the numbers were entered in reverse order. I also ran into a syntax error after making the changes because I was missing the closing bracket. Once I corrected that, everything working normally.
 
 ## How did Git help you track your progress through the debugging process?
--
+- Git helped me with saving different versions of my project as I completed each task. Instead of making all the changes at once, I could create a commit after fixing each method. This made it easier to keep track of what I changed and gave me a way to go back to an earlier version if something went wrong. 
 
 ## Why is it important to make small, frequent commits when debugging code?
--
+- I think making smaller commits is helpful because it's easier to identify which changes caused a problem. If I had made a bunch of changes at once and something stopped working, it would be harder to figure out where the issue started. Smaller commits also make it easier to undo a specific change without losing everything else.
 
 ## What did you learn about using JUnit tests to guide debugging?
--
+- I learned that JUnit can help identify problems in code without having to manually test every possible input. The tests shown me what the expected results were compared to what the program actually returned. I also learned how important it is to test different situations, like empty arrays, boundary values, and numbers entered in reverse order.
 
 ---
 
 # Commit 5: Final Reflection
 
 ## What did you complete or update before making this final commit?
--
+- I completed the overall reflection in the README.md file and reviewed my previous answers to make sure everything was documented. I also check that the Java methods were corrected and that the JUnit test passed.
 
 ## Why is it useful to document your work after completing a programming task?
--
+- Documentation helps explain what changes were made and why they were necessary. If I need to revisit the project later, I won't have to guess what I was doing. It also makes it easier for someone else to understand the code and the problems that were fixed.
