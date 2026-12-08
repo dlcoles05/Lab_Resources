@@ -9,7 +9,6 @@ https://github.com/dlcoles05/Lab_Resources
 ---
 
 # Commit 1: BuggyProgram starter with JUnit test
-=
 
 ## What did you include in this commit?
 - I included the original BuggyProgram.java file, the JUnit test files, and the README.md file before making any changes.
