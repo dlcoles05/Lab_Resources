@@ -37,16 +37,16 @@ https://github.com/dlcoles05/Lab_Resources
 # Commit 3: Task 2 (sumEvenNumbers)
 
 ## Which tests in Task2Test were failing before your fix?
--
+- All three tests were failing, including testEmpty(), which caused an ArrayIndexOutOfBoundsExecption when the program tried to access an empty array.
 
 ## What was the issue in the code?
--
+- The method started the sum at 1 instead of 0, and the for loop used <= instead <. This caused the loop to go beyond the array's valid indexes.
 
 ## What change did you make to fix it?
--
+- I changed starting sum to 0 and corrected teh loop condition so it stops before reaching the array's length.
 
 ## How did the tests help guide your fix?
--
+- The JUnit tests helped me identify where the program was failing. The empty array test was especially helpful because it showed how the incorrect loop condition could cause the program to crash.
 
 ---
 
